@@ -1,0 +1,1999 @@
+{
+  "turretBaseRotationDeg": 90.0,
+  "turretBaseScale": 0.5,
+  "skins": [
+    {
+      "id": "default",
+      "folder": "",
+      "displayName": "Default",
+      "animationFrames": 1,
+      "turretScale": 1.0
+    },
+    {
+      "id": "blue",
+      "folder": "blue",
+      "displayName": "Blue",
+      "animationFrames": 1,
+      "turretScale": 1.0
+    },
+    {
+      "id": "green",
+      "folder": "green",
+      "displayName": "Green",
+      "animationFrames": 1,
+      "turretScale": 1.0
+    },
+    {
+      "id": "steampunk",
+      "folder": "steampunk",
+      "displayName": "Steampunk",
+      "animationFrames": 1,
+      "turretScale": 1.0
+    },
+    {
+      "id": "retrofuture",
+      "folder": "retrofuture",
+      "displayName": "Retro Future",
+      "animationFrames": 1,
+      "turretScale": 1.0
+    },
+    {
+      "id": "spacemas",
+      "folder": "spacemas",
+      "displayName": "Spacemas",
+      "animationFrames": 2,
+      "turretScale": 1.0
+    },
+    {
+      "id": "spaceversary",
+      "folder": "anniversary",
+      "displayName": "Spaceversary",
+      "animationFrames": 1,
+      "turretScale": 1.0
+    },
+    {
+      "id": "spacezard",
+      "folder": "archon",
+      "displayName": "Archon",
+      "animationFrames": 1,
+      "turretScale": 1.0
+    },
+    {
+      "id": "speed_racer",
+      "folder": "racer",
+      "displayName": "Speedster",
+      "animationFrames": 1,
+      "turretScale": 1.0
+    },
+    {
+      "id": "advanced",
+      "folder": "advanced",
+      "displayName": "Advanced",
+      "animationFrames": 1,
+      "turretScale": 0.9
+    },
+    {
+      "id": "golden",
+      "folder": "golden",
+      "displayName": "Golden",
+      "animationFrames": 1,
+      "turretScale": 0.9
+    },
+    {
+      "id": "haunted",
+      "folder": "haunted",
+      "displayName": "Haunted",
+      "animationFrames": 1,
+      "turretScale": 1.0
+    }
+  ],
+  "playerShips": [
+    {
+      "id": "Fighter",
+      "name": "Fighter",
+      "class": "light",
+      "fleetResourcesCost": 10,
+      "deploymentWeight": 1,
+      "deploymentColumns": 3,
+      "deploymentRows": 3,
+      "ability": null,
+      "texture": "data/textures/player/player_fighter.png",
+      "sourcePath": "assets/player/player_fighter.png",
+      "skins": {
+        "default": "data/textures/player/player_fighter.png",
+        "blue": "data/textures/player/skins/blue/player_fighter.png",
+        "green": "data/textures/player/skins/green/player_fighter.png",
+        "steampunk": "data/textures/player/skins/steampunk/player_fighter.png",
+        "retrofuture": "data/textures/player/skins/retrofuture/player_fighter.png",
+        "spacemas": "data/textures/player/skins/spacemas/player_fighter.png",
+        "spaceversary": "data/textures/player/skins/anniversary/player_fighter.png",
+        "spacezard": "data/textures/player/skins/archon/player_fighter.png",
+        "advanced": "data/textures/player/skins/advanced/player_fighter.png",
+        "golden": "data/textures/player/skins/golden/player_fighter.png",
+        "haunted": "data/textures/player/skins/haunted/player_fighter.png"
+      },
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "right",
+      "showTurrets": false,
+      "turretScale": 1.0,
+      "weaponTurretScale": null,
+      "defaultTurret": null,
+      "turretMounts": [],
+      "alternateSkinTurretMounts": {},
+      "availableMods": {
+        "primary": [
+          "FighterMiniRailgunMod"
+        ],
+        "secondary": [],
+        "tertiary": []
+      }
+    },
+    {
+      "id": "Corvette",
+      "name": "Corvette",
+      "class": "light",
+      "fleetResourcesCost": 10,
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 2,
+      "ability": null,
+      "texture": "data/textures/player/basic.png",
+      "sourcePath": "assets/player/basic.png",
+      "skins": {
+        "default": "data/textures/player/basic.png",
+        "blue": "data/textures/player/skins/blue/basic.png",
+        "green": "data/textures/player/skins/green/basic.png",
+        "steampunk": "data/textures/player/skins/steampunk/basic.png",
+        "retrofuture": "data/textures/player/skins/retrofuture/basic.png",
+        "spacemas": "data/textures/player/skins/spacemas/basic.png",
+        "spaceversary": "data/textures/player/skins/anniversary/basic.png",
+        "spacezard": "data/textures/player/skins/archon/basic.png",
+        "speed_racer": "data/textures/player/skins/racer/basic.png",
+        "advanced": "data/textures/player/skins/advanced/basic.png",
+        "golden": "data/textures/player/skins/golden/basic.png",
+        "haunted": "data/textures/player/skins/haunted/basic.png"
+      },
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 90.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "right",
+      "showTurrets": true,
+      "turretScale": 1.0,
+      "weaponTurretScale": 0.5,
+      "defaultTurret": "laser_cannon1",
+      "turretMounts": [
+        {
+          "x": 0.0,
+          "y": 0.0
+        }
+      ],
+      "alternateSkinTurretMounts": {
+        "golden": [
+          {
+            "x": 8.0,
+            "y": 0.0
+          }
+        ],
+        "advanced": [
+          {
+            "x": 8.0,
+            "y": 0.0
+          }
+        ]
+      },
+      "availableMods": {
+        "primary": [
+          "CorvetteChargeLaserMod",
+          "CorvetteChargeLaserBurst"
+        ],
+        "secondary": [
+          "ShieldMod"
+        ],
+        "tertiary": [
+          "CorvetteRapidFire"
+        ]
+      }
+    },
+    {
+      "id": "Frigate",
+      "name": "Frigate",
+      "class": "light",
+      "fleetResourcesCost": 10,
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 2,
+      "ability": null,
+      "texture": "data/textures/player/beefy.png",
+      "sourcePath": "assets/player/beefy.png",
+      "skins": {
+        "default": "data/textures/player/beefy.png",
+        "blue": "data/textures/player/skins/blue/beefy.png",
+        "green": "data/textures/player/skins/green/beefy.png",
+        "steampunk": "data/textures/player/skins/steampunk/beefy.png",
+        "retrofuture": "data/textures/player/skins/retrofuture/beefy.png",
+        "spacemas": "data/textures/player/skins/spacemas/beefy.png",
+        "spaceversary": "data/textures/player/skins/anniversary/beefy.png",
+        "spacezard": "data/textures/player/skins/archon/beefy.png",
+        "speed_racer": "data/textures/player/skins/racer/beefy.png",
+        "advanced": "data/textures/player/skins/advanced/beefy.png",
+        "golden": "data/textures/player/skins/golden/beefy.png",
+        "haunted": "data/textures/player/skins/haunted/beefy.png"
+      },
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 90.0,
+        "scaleX": 0.5,
+        "scaleY": 0.5
+      },
+      "facing": "right",
+      "showTurrets": true,
+      "turretScale": 1.0,
+      "weaponTurretScale": 0.5,
+      "defaultTurret": "kinetic_cannon1",
+      "turretMounts": [
+        {
+          "x": 37.0,
+          "y": 0.0
+        },
+        {
+          "x": 2.0,
+          "y": 0.0
+        }
+      ],
+      "alternateSkinTurretMounts": {},
+      "availableMods": {
+        "primary": [
+          "FrigateMissileMod",
+          "FrigateRapidMissileMod"
+        ],
+        "secondary": [
+          "ArmorMod"
+        ],
+        "tertiary": [
+          "FrigateHealthBoost"
+        ]
+      }
+    },
+    {
+      "id": "Cruiser",
+      "name": "Cruiser",
+      "class": "medium",
+      "fleetResourcesCost": 20,
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 2,
+      "ability": null,
+      "texture": "data/textures/player/cruiser.png",
+      "sourcePath": "assets/player/cruiser.png",
+      "skins": {
+        "default": "data/textures/player/cruiser.png",
+        "blue": "data/textures/player/skins/blue/cruiser.png",
+        "green": "data/textures/player/skins/green/cruiser.png",
+        "steampunk": "data/textures/player/skins/steampunk/cruiser.png",
+        "retrofuture": "data/textures/player/skins/retrofuture/cruiser.png",
+        "spacemas": "data/textures/player/skins/spacemas/cruiser.png",
+        "spaceversary": "data/textures/player/skins/anniversary/cruiser.png",
+        "spacezard": "data/textures/player/skins/archon/cruiser.png",
+        "speed_racer": "data/textures/player/skins/racer/cruiser.png",
+        "advanced": "data/textures/player/skins/advanced/cruiser.png",
+        "golden": "data/textures/player/skins/golden/cruiser.png",
+        "haunted": "data/textures/player/skins/haunted/cruiser.png"
+      },
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 90.0,
+        "scaleX": 0.6,
+        "scaleY": 0.6
+      },
+      "facing": "right",
+      "showTurrets": true,
+      "turretScale": 0.95,
+      "weaponTurretScale": 0.5,
+      "defaultTurret": "kinetic_cannon1",
+      "turretMounts": [
+        {
+          "x": 40.0,
+          "y": 0.0
+        },
+        {
+          "x": 21.0,
+          "y": 0.0
+        },
+        {
+          "x": -7.0,
+          "y": 0.0
+        }
+      ],
+      "alternateSkinTurretMounts": {
+        "golden": [
+          {
+            "x": 45.0,
+            "y": 0.0
+          },
+          {
+            "x": 26.0,
+            "y": 0.0
+          },
+          {
+            "x": -2.0,
+            "y": 0.0
+          }
+        ],
+        "advanced": [
+          {
+            "x": 45.0,
+            "y": 0.0
+          },
+          {
+            "x": 26.0,
+            "y": 0.0
+          },
+          {
+            "x": -2.0,
+            "y": 0.0
+          }
+        ]
+      },
+      "availableMods": {
+        "primary": [
+          "CruiserParticleCannonMod"
+        ],
+        "secondary": [
+          "CruiserSingleArmorTank"
+        ],
+        "tertiary": []
+      }
+    },
+    {
+      "id": "HeavyCruiser",
+      "name": "Heavy Cruiser",
+      "class": "medium",
+      "fleetResourcesCost": 20,
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 2,
+      "ability": null,
+      "texture": "data/textures/player/heavycruiser.png",
+      "sourcePath": "assets/player/heavycruiser.png",
+      "skins": {
+        "default": "data/textures/player/heavycruiser.png",
+        "blue": "data/textures/player/skins/blue/heavycruiser.png",
+        "green": "data/textures/player/skins/green/heavycruiser.png",
+        "steampunk": "data/textures/player/skins/steampunk/heavycruiser.png",
+        "retrofuture": "data/textures/player/skins/retrofuture/heavycruiser.png",
+        "spacemas": "data/textures/player/skins/spacemas/heavycruiser.png",
+        "spaceversary": "data/textures/player/skins/anniversary/heavycruiser.png",
+        "spacezard": "data/textures/player/skins/archon/heavycruiser.png",
+        "speed_racer": "data/textures/player/skins/racer/heavycruiser.png",
+        "advanced": "data/textures/player/skins/advanced/heavycruiser.png",
+        "golden": "data/textures/player/skins/golden/heavycruiser.png",
+        "haunted": "data/textures/player/skins/haunted/heavycruiser.png"
+      },
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 90.0,
+        "scaleX": 0.625,
+        "scaleY": 0.625
+      },
+      "facing": "right",
+      "showTurrets": true,
+      "turretScale": 1.2,
+      "weaponTurretScale": 0.5,
+      "defaultTurret": "laser_cannon1",
+      "turretMounts": [
+        {
+          "x": 0.0,
+          "y": 0.0
+        }
+      ],
+      "alternateSkinTurretMounts": {},
+      "availableMods": {
+        "primary": [
+          "HeavyCruiserBeamMod"
+        ],
+        "secondary": [],
+        "tertiary": []
+      }
+    },
+    {
+      "id": "PlayerCommandShip",
+      "name": "Base",
+      "class": "command",
+      "fleetResourcesCost": 0,
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 1,
+      "ability": null,
+      "texture": "data/textures/player/fleet_base.png",
+      "sourcePath": "assets/forward_base/fleet_base.png",
+      "skins": {
+        "default": "data/textures/player/fleet_base.png",
+        "ren1": "data/textures/player/fleet_base_ren1.png",
+        "ren2": "data/textures/player/fleet_base_ren2.png",
+        "ren3": "data/textures/player/fleet_base_ren3.png"
+      },
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 90.0,
+        "scaleX": 0.378,
+        "scaleY": 0.378
+      },
+      "facing": "right",
+      "showTurrets": false,
+      "turretScale": 1.0,
+      "weaponTurretScale": null,
+      "defaultTurret": null,
+      "turretMounts": [],
+      "alternateSkinTurretMounts": {},
+      "availableMods": {
+        "primary": [],
+        "secondary": [],
+        "tertiary": []
+      }
+    }
+  ],
+  "playerMods": [
+    {
+      "id": "FighterMiniRailgunMod",
+      "name": "Fighter Mini Rail Gun",
+      "description": "Fighter Mini Railgun",
+      "ship": "Fighter",
+      "slot": 0,
+      "slotName": "primary",
+      "unlockGalaxy": 4,
+      "galaxyScope": "all",
+      "weaponOverride": "FMiniRailgun",
+      "turretSprite": "kinetic_cannon1",
+      "weaponTurretScale": 0.5,
+      "abilityOverride": null,
+      "deploymentOverride": null,
+      "grantsArmor": false,
+      "grantsShield": false,
+      "statChanges": [],
+      "texture": "data/textures/mods/clout.png",
+      "sourcePath": "assets/interface/warp/clout.png"
+    },
+    {
+      "id": "CorvetteChargeLaserMod",
+      "name": "Corvette Charge Laser",
+      "description": "Corvette Charge Laser",
+      "ship": "Corvette",
+      "slot": 0,
+      "slotName": "primary",
+      "unlockGalaxy": 2,
+      "galaxyScope": "all",
+      "weaponOverride": "FChargeLaser",
+      "turretSprite": "charge_laser1",
+      "weaponTurretScale": 0.5,
+      "abilityOverride": null,
+      "deploymentOverride": null,
+      "grantsArmor": false,
+      "grantsShield": false,
+      "statChanges": [
+        {
+          "stat": "closest_distance",
+          "type": 2,
+          "amount": 700
+        },
+        {
+          "stat": "arrival_time",
+          "type": 2,
+          "amount": 1
+        }
+      ],
+      "texture": "data/textures/mods/atomic-slashes.png",
+      "sourcePath": "assets/interface/warp/atomic-slashes.png"
+    },
+    {
+      "id": "CorvetteChargeLaserBurst",
+      "name": "Corvette Burst CL",
+      "description": "Corvette Charge Laser Burst",
+      "ship": "Corvette",
+      "slot": 0,
+      "slotName": "primary",
+      "unlockGalaxy": 11,
+      "galaxyScope": "galaxy11",
+      "weaponOverride": "FChargeLaser",
+      "turretSprite": "charge_laser1",
+      "weaponTurretScale": 0.5,
+      "abilityOverride": null,
+      "deploymentOverride": null,
+      "grantsArmor": false,
+      "grantsShield": false,
+      "statChanges": [
+        {
+          "stat": "closest_distance",
+          "type": 2,
+          "amount": 700
+        },
+        {
+          "stat": "arrival_time",
+          "type": 2,
+          "amount": 1
+        },
+        {
+          "stat": "burst_fire",
+          "type": 0,
+          "amount": 1
+        },
+        {
+          "stat": "damage",
+          "type": 1,
+          "amount": 0.75
+        }
+      ],
+      "texture": "data/textures/mods/crowned-explosion.png",
+      "sourcePath": "assets/interface/warp/crowned-explosion.png"
+    },
+    {
+      "id": "ShieldMod",
+      "name": "Corvette Shield",
+      "description": "Shields with additional health but reduced damage",
+      "ship": "Corvette",
+      "slot": 1,
+      "slotName": "secondary",
+      "unlockGalaxy": 3,
+      "galaxyScope": "all",
+      "weaponOverride": null,
+      "turretSprite": null,
+      "weaponTurretScale": null,
+      "abilityOverride": null,
+      "deploymentOverride": null,
+      "grantsArmor": false,
+      "grantsShield": true,
+      "statChanges": [
+        {
+          "stat": "shield_ratio",
+          "type": 2,
+          "amount": 0.9
+        },
+        {
+          "stat": "health_scale",
+          "type": 1,
+          "amount": 1.25
+        },
+        {
+          "stat": "damage_scale",
+          "type": 1,
+          "amount": 0.95
+        }
+      ],
+      "texture": "data/textures/mods/hexes.png",
+      "sourcePath": "assets/interface/warp/hexes.png"
+    },
+    {
+      "id": "CorvetteRapidFire",
+      "name": "Corvette Rapid Fire",
+      "description": "Grants Rapid Fire Ability",
+      "ship": "Corvette",
+      "slot": 2,
+      "slotName": "tertiary",
+      "unlockGalaxy": 11,
+      "galaxyScope": "galaxy11",
+      "weaponOverride": null,
+      "turretSprite": null,
+      "weaponTurretScale": null,
+      "abilityOverride": "G11RapidFire",
+      "deploymentOverride": null,
+      "grantsArmor": false,
+      "grantsShield": false,
+      "statChanges": [],
+      "texture": "data/textures/mods/laser-sparks.png",
+      "sourcePath": "assets/interface/warp/laser-sparks.png"
+    },
+    {
+      "id": "FrigateMissileMod",
+      "name": "Frigate Missile",
+      "description": "Frigate Missiles",
+      "ship": "Frigate",
+      "slot": 0,
+      "slotName": "primary",
+      "unlockGalaxy": 2,
+      "galaxyScope": "all",
+      "weaponOverride": "FMissileLauncher",
+      "turretSprite": "missile_launcher1",
+      "weaponTurretScale": 0.5,
+      "abilityOverride": null,
+      "deploymentOverride": null,
+      "grantsArmor": false,
+      "grantsShield": false,
+      "statChanges": [],
+      "texture": "data/textures/mods/arrow-scope.png",
+      "sourcePath": "assets/interface/warp/arrow-scope.png"
+    },
+    {
+      "id": "FrigateRapidMissileMod",
+      "name": "Frigate Rapid Missiles",
+      "description": "Frigate Rapid Missiles",
+      "ship": "Frigate",
+      "slot": 0,
+      "slotName": "primary",
+      "unlockGalaxy": 12,
+      "galaxyScope": "galaxy12",
+      "weaponOverride": "FMissileLauncher",
+      "turretSprite": "missile_launcher1",
+      "weaponTurretScale": 0.5,
+      "abilityOverride": null,
+      "deploymentOverride": null,
+      "grantsArmor": false,
+      "grantsShield": false,
+      "statChanges": [
+        {
+          "stat": "closest_distance",
+          "type": 2,
+          "amount": 250
+        },
+        {
+          "stat": "arrival_time",
+          "type": 1,
+          "amount": 1.3
+        },
+        {
+          "stat": "max_range",
+          "type": 1,
+          "amount": 0.75
+        },
+        {
+          "stat": "max_targets",
+          "type": 0,
+          "amount": -1
+        },
+        {
+          "stat": "fire_rate",
+          "type": 1,
+          "amount": 2
+        },
+        {
+          "stat": "damage",
+          "type": 1,
+          "amount": 1.5
+        }
+      ],
+      "texture": "data/textures/mods/missile-swarm.png",
+      "sourcePath": "assets/cores/milestones/missile-swarm.png"
+    },
+    {
+      "id": "ArmorMod",
+      "name": "Frigate Armor",
+      "description": "Armor with additional health but reduced damage",
+      "ship": "Frigate",
+      "slot": 1,
+      "slotName": "secondary",
+      "unlockGalaxy": 3,
+      "galaxyScope": "all",
+      "weaponOverride": null,
+      "turretSprite": null,
+      "weaponTurretScale": null,
+      "abilityOverride": null,
+      "deploymentOverride": null,
+      "grantsArmor": true,
+      "grantsShield": false,
+      "statChanges": [
+        {
+          "stat": "armored",
+          "type": 2,
+          "amount": 1
+        },
+        {
+          "stat": "health_scale",
+          "type": 1,
+          "amount": 1.25
+        },
+        {
+          "stat": "damage_scale",
+          "type": 1,
+          "amount": 0.95
+        }
+      ],
+      "texture": "data/textures/mods/layered-armor.png",
+      "sourcePath": "assets/interface/warp/layered-armor.png"
+    },
+    {
+      "id": "FrigateHealthBoost",
+      "name": "Frigate Health Boost",
+      "description": "2x Health and Dampening Field Ability",
+      "ship": "Frigate",
+      "slot": 2,
+      "slotName": "tertiary",
+      "unlockGalaxy": 12,
+      "galaxyScope": "galaxy12",
+      "weaponOverride": null,
+      "turretSprite": null,
+      "weaponTurretScale": null,
+      "abilityOverride": "G12DampeningField",
+      "deploymentOverride": null,
+      "grantsArmor": false,
+      "grantsShield": false,
+      "statChanges": [
+        {
+          "stat": "health_scale",
+          "type": 1,
+          "amount": 2
+        }
+      ],
+      "texture": "data/textures/mods/save-arrow.png",
+      "sourcePath": "assets/interface/warp/save-arrow.png"
+    },
+    {
+      "id": "CruiserParticleCannonMod",
+      "name": "Cruiser Particle Cannon",
+      "description": "Cruiser Particle Cannon",
+      "ship": "Cruiser",
+      "slot": 0,
+      "slotName": "primary",
+      "unlockGalaxy": 9,
+      "galaxyScope": "all",
+      "weaponOverride": "FParticleCannon",
+      "turretSprite": "kinetic_cannon1",
+      "weaponTurretScale": 0.5,
+      "abilityOverride": null,
+      "deploymentOverride": null,
+      "grantsArmor": false,
+      "grantsShield": false,
+      "statChanges": [
+        {
+          "stat": "closest_distance",
+          "type": 2,
+          "amount": 1050
+        },
+        {
+          "stat": "arrival_time",
+          "type": 2,
+          "amount": 0.5
+        }
+      ],
+      "texture": "data/textures/mods/hypersonic-bolt.png",
+      "sourcePath": "assets/interface/warp/hypersonic-bolt.png"
+    },
+    {
+      "id": "CruiserSingleArmorTank",
+      "name": "Cruiser Armor Tank",
+      "description": "Single armored cruiser reduces damage taken (always takes some damage)",
+      "ship": "Cruiser",
+      "slot": 1,
+      "slotName": "secondary",
+      "unlockGalaxy": 5,
+      "galaxyScope": "all",
+      "weaponOverride": null,
+      "turretSprite": null,
+      "weaponTurretScale": null,
+      "abilityOverride": null,
+      "deploymentOverride": {
+        "cols": 1,
+        "rows": 1
+      },
+      "grantsArmor": true,
+      "grantsShield": false,
+      "statChanges": [
+        {
+          "stat": "armored",
+          "type": 2,
+          "amount": 1
+        },
+        {
+          "stat": "damage_block_health_percent",
+          "type": 2,
+          "amount": 0.01
+        },
+        {
+          "stat": "damage_scale",
+          "type": 1,
+          "amount": 1.75
+        },
+        {
+          "stat": "health_scale",
+          "type": 1,
+          "amount": 2
+        },
+        {
+          "stat": "deployment_columns",
+          "type": 2,
+          "amount": 1
+        },
+        {
+          "stat": "deployment_rows",
+          "type": 2,
+          "amount": 1
+        }
+      ],
+      "texture": "data/textures/mods/shield.png",
+      "sourcePath": "assets/interface/warp/shield.png"
+    },
+    {
+      "id": "HeavyCruiserBeamMod",
+      "name": "Heavy Cruiser Beam",
+      "description": "Heavy Cruiser Beam Laser",
+      "ship": "HeavyCruiser",
+      "slot": 0,
+      "slotName": "primary",
+      "unlockGalaxy": 6,
+      "galaxyScope": "all",
+      "weaponOverride": "FBeamLaser",
+      "turretSprite": "beam_laser1",
+      "weaponTurretScale": 0.5,
+      "abilityOverride": null,
+      "deploymentOverride": null,
+      "grantsArmor": false,
+      "grantsShield": false,
+      "statChanges": [],
+      "texture": "data/textures/mods/ion-cannon-blast.png",
+      "sourcePath": "assets/interface/warp/ion-cannon-blast.png"
+    }
+  ],
+  "enemyShips": [
+    {
+      "id": "EnemyArmor",
+      "name": "Armored",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 3,
+      "armored": true,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyRed1.png",
+      "sourcePath": "assets/enemies/enemyRed1.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyArmor2",
+      "name": "Armored",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 3,
+      "armored": true,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyRed1.png",
+      "sourcePath": "assets/enemies/enemyRed1.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyBasic",
+      "name": "Enemy",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 3,
+      "armored": false,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlack1.png",
+      "sourcePath": "assets/enemies/enemyBlack1.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyBasic2",
+      "name": "Enemy",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 3,
+      "armored": false,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlack1.png",
+      "sourcePath": "assets/enemies/enemyBlack1.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyCommandCarrier",
+      "name": "Command Ship Carrier",
+      "class": "command",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 1,
+      "armored": false,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemycarrierbase.png",
+      "sourcePath": "assets/enemies/enemycarrierbase.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 90.0,
+        "scaleX": 0.15,
+        "scaleY": 0.15
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyCommandShip",
+      "name": "Enemy Base",
+      "class": "command",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 1,
+      "armored": false,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/base5.png",
+      "sourcePath": "assets/forward_base/base5.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 90.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyEliteShotgun",
+      "name": "Elite Shotgun",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 3,
+      "armored": false,
+      "hasShield": true,
+      "hasBarrier": true,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyPurple5.png",
+      "sourcePath": "assets/enemies/enemyPurple5.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyEliteSkirmisher",
+      "name": "Elite Skirmisher",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 4,
+      "armored": true,
+      "hasShield": false,
+      "hasBarrier": true,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyRed2.png",
+      "sourcePath": "assets/enemies/enemyRed2.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.3,
+        "scaleY": 0.3
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyGatling",
+      "name": "Gatling",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 1,
+      "armored": false,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlack7.png",
+      "sourcePath": "assets/enemies/enemyBlack7.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.6,
+        "scaleY": 0.6
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyGatlingArmor",
+      "name": "Armored Gatling",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 1,
+      "armored": true,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyRed7.png",
+      "sourcePath": "assets/enemies/enemyRed7.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.6,
+        "scaleY": 0.6
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyGatlingShield",
+      "name": "Shielded Gatling",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 1,
+      "armored": false,
+      "hasShield": true,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlue7.png",
+      "sourcePath": "assets/enemies/enemyBlue7.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.6,
+        "scaleY": 0.6
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyMBulwark",
+      "name": "Medium Bulwark",
+      "class": "medium",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 1,
+      "armored": false,
+      "hasShield": true,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyTeal10.png",
+      "sourcePath": "assets/enemies/enemyTeal10.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.75,
+        "scaleY": 0.75
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyMIronclad",
+      "name": "Medium Ironclad",
+      "class": "medium",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 1,
+      "armored": true,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyRed10.png",
+      "sourcePath": "assets/enemies/enemyRed10.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.75,
+        "scaleY": 0.75
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyMedium",
+      "name": "Medium",
+      "class": "medium",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 2,
+      "armored": false,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlack4.png",
+      "sourcePath": "assets/enemies/enemyBlack4.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.75,
+        "scaleY": 0.75
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyMedium2",
+      "name": "Medium",
+      "class": "medium",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 2,
+      "armored": false,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlack4.png",
+      "sourcePath": "assets/enemies/enemyBlack4.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.75,
+        "scaleY": 0.75
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyMediumArmor",
+      "name": "Medium Armored",
+      "class": "medium",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 2,
+      "armored": true,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyRed4.png",
+      "sourcePath": "assets/enemies/enemyRed4.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.75,
+        "scaleY": 0.75
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyMediumArmor2",
+      "name": "Medium Armored",
+      "class": "medium",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 2,
+      "armored": true,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyRed4.png",
+      "sourcePath": "assets/enemies/enemyRed4.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.75,
+        "scaleY": 0.75
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyMediumRegen",
+      "name": "Medium Regen",
+      "class": "medium",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 2,
+      "armored": false,
+      "hasShield": true,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyTeal4.png",
+      "sourcePath": "assets/enemies/enemyTeal4.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.75,
+        "scaleY": 0.75
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyMediumShield",
+      "name": "Medium Shielded",
+      "class": "medium",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 2,
+      "armored": false,
+      "hasShield": true,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlue4.png",
+      "sourcePath": "assets/enemies/enemyBlue4.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.75,
+        "scaleY": 0.75
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyMediumShield2",
+      "name": "Medium Shielded",
+      "class": "medium",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 2,
+      "armored": false,
+      "hasShield": true,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlue4.png",
+      "sourcePath": "assets/enemies/enemyBlue4.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.75,
+        "scaleY": 0.75
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyMissiles",
+      "name": "Missiles",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 2,
+      "armored": false,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlack8.png",
+      "sourcePath": "assets/enemies/enemyBlack8.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyMissilesArmor",
+      "name": "Armored Missiles",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 2,
+      "armored": true,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlack8.png",
+      "sourcePath": "assets/enemies/enemyBlack8.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyMissilesShield",
+      "name": "Shielded Missiles",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 1,
+      "deploymentRows": 2,
+      "armored": false,
+      "hasShield": true,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlack8.png",
+      "sourcePath": "assets/enemies/enemyBlack8.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyShield",
+      "name": "Shield",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 3,
+      "armored": false,
+      "hasShield": true,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlue1.png",
+      "sourcePath": "assets/enemies/enemyBlue1.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyShield2",
+      "name": "Shield",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 3,
+      "armored": false,
+      "hasShield": true,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlue1.png",
+      "sourcePath": "assets/enemies/enemyBlue1.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyShotgun",
+      "name": "Shotgun",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 2,
+      "armored": false,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlack5.png",
+      "sourcePath": "assets/enemies/enemyBlack5.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyShotgunArmor",
+      "name": "Armored Shotgun",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 2,
+      "armored": true,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyRed5.png",
+      "sourcePath": "assets/enemies/enemyRed5.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemyShotgunShield",
+      "name": "Shielded Shotgun",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 2,
+      "armored": false,
+      "hasShield": true,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlue5.png",
+      "sourcePath": "assets/enemies/enemyBlue5.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemySkirmisher",
+      "name": "Skirmisher",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 3,
+      "deploymentRows": 4,
+      "armored": false,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlack2.png",
+      "sourcePath": "assets/enemies/enemyBlack2.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.3,
+        "scaleY": 0.3
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemySkirmisherArmor",
+      "name": "Armored Skirmisher",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 3,
+      "deploymentRows": 4,
+      "armored": true,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyRed2.png",
+      "sourcePath": "assets/enemies/enemyRed2.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.3,
+        "scaleY": 0.3
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemySkirmisherArmor2",
+      "name": "Armored Skirmisher",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 3,
+      "deploymentRows": 4,
+      "armored": true,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyRed2.png",
+      "sourcePath": "assets/enemies/enemyRed2.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.3,
+        "scaleY": 0.3
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemySkirmisherShield",
+      "name": "Shielded Skirmisher",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 3,
+      "deploymentRows": 4,
+      "armored": false,
+      "hasShield": true,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlue2.png",
+      "sourcePath": "assets/enemies/enemyBlue2.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.3,
+        "scaleY": 0.3
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemySniper",
+      "name": "Sniper",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 1,
+      "armored": false,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlack3.png",
+      "sourcePath": "assets/enemies/enemyBlack3.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemySniperArmor",
+      "name": "Armored Sniper",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 1,
+      "armored": true,
+      "hasShield": false,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyRed3.png",
+      "sourcePath": "assets/enemies/enemyRed3.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    },
+    {
+      "id": "EnemySniperShield",
+      "name": "Shielded Sniper",
+      "class": "light",
+      "deploymentWeight": 1,
+      "deploymentColumns": 2,
+      "deploymentRows": 1,
+      "armored": false,
+      "hasShield": true,
+      "hasBarrier": false,
+      "damageType": "neutral",
+      "ability": null,
+      "texture": "data/textures/enemies/enemyBlue3.png",
+      "sourcePath": "assets/enemies/enemyBlue3.png",
+      "sprite": {
+        "offsetX": 0.0,
+        "offsetY": 0.5,
+        "rotationDeg": 0.0,
+        "scaleX": 0.4,
+        "scaleY": 0.4
+      },
+      "facing": "left"
+    }
+  ],
+  "enemyMods": [
+    {
+      "id": "CommandShipRange",
+      "description": "Command Ship Range",
+      "slot": 0,
+      "slotName": "primary",
+      "weaponOverride": null,
+      "damageType": null,
+      "abilityOverride": null,
+      "texture": "data/textures/mods/bowling-propulsion.png",
+      "sourcePath": "assets/interface/warp/bowling-propulsion.png"
+    },
+    {
+      "id": "DoubleDamage",
+      "description": "",
+      "slot": 1,
+      "slotName": "secondary",
+      "weaponOverride": null,
+      "damageType": null,
+      "abilityOverride": null,
+      "texture": "data/textures/mods/bowling-propulsion.png",
+      "sourcePath": "assets/interface/warp/bowling-propulsion.png"
+    },
+    {
+      "id": "KineticGatling",
+      "description": "Armor Damage Gatling",
+      "slot": 0,
+      "slotName": "primary",
+      "weaponOverride": "FEKineticGatling",
+      "damageType": "armor",
+      "abilityOverride": null,
+      "texture": "data/textures/mods/bowling-propulsion.png",
+      "sourcePath": "assets/interface/warp/bowling-propulsion.png"
+    },
+    {
+      "id": "KineticWeapon",
+      "description": "Armor Damage Weapon",
+      "slot": 0,
+      "slotName": "primary",
+      "weaponOverride": "FEBallisticCannon",
+      "damageType": "armor",
+      "abilityOverride": null,
+      "texture": "data/textures/mods/bowling-propulsion.png",
+      "sourcePath": "assets/interface/warp/bowling-propulsion.png"
+    },
+    {
+      "id": "LaserGatling",
+      "description": "Shield Damage Gatling",
+      "slot": 0,
+      "slotName": "primary",
+      "weaponOverride": "FELaserGatling",
+      "damageType": "shield",
+      "abilityOverride": null,
+      "texture": "data/textures/mods/bowling-propulsion.png",
+      "sourcePath": "assets/interface/warp/bowling-propulsion.png"
+    },
+    {
+      "id": "LaserWeapon",
+      "description": "Shield Damage Weapon",
+      "slot": 0,
+      "slotName": "primary",
+      "weaponOverride": "FELaserCannon",
+      "damageType": "shield",
+      "abilityOverride": null,
+      "texture": "data/textures/mods/bowling-propulsion.png",
+      "sourcePath": "assets/interface/warp/bowling-propulsion.png"
+    },
+    {
+      "id": "PlasmaGatling",
+      "description": "Plasma Damage Gatling",
+      "slot": 0,
+      "slotName": "primary",
+      "weaponOverride": "FEPlasmaGatling",
+      "damageType": "hull",
+      "abilityOverride": null,
+      "texture": "data/textures/mods/bowling-propulsion.png",
+      "sourcePath": "assets/interface/warp/bowling-propulsion.png"
+    },
+    {
+      "id": "PlasmaSniper",
+      "description": "Hull Damage Sniper",
+      "slot": 0,
+      "slotName": "primary",
+      "weaponOverride": "FEPlasmaSniper",
+      "damageType": "hull",
+      "abilityOverride": null,
+      "texture": "data/textures/mods/bowling-propulsion.png",
+      "sourcePath": "assets/interface/warp/bowling-propulsion.png"
+    },
+    {
+      "id": "PlasmaWeapon",
+      "description": "Hull Damage Weapon",
+      "slot": 0,
+      "slotName": "primary",
+      "weaponOverride": "FEPlasmaCannon",
+      "damageType": "hull",
+      "abilityOverride": null,
+      "texture": "data/textures/mods/bowling-propulsion.png",
+      "sourcePath": "assets/interface/warp/bowling-propulsion.png"
+    }
+  ],
+  "turrets": [
+    {
+      "id": "beam_laser1",
+      "default": "data/textures/turrets/beam_laser1.png",
+      "sourcePath": "assets/turrets/beam_laser1.png",
+      "skins": {
+        "blue": "data/textures/turrets/skins/blue/beam_laser1.png",
+        "green": "data/textures/turrets/skins/green/beam_laser1.png",
+        "steampunk": "data/textures/turrets/skins/steampunk/beam_laser1.png",
+        "retrofuture": "data/textures/turrets/skins/retrofuture/beam_laser1.png",
+        "spaceversary": "data/textures/turrets/skins/anniversary/beam_laser1.png",
+        "spacezard": "data/textures/turrets/skins/archon/beam_laser1.png",
+        "advanced": "data/textures/turrets/skins/advanced/beam_laser1.png",
+        "golden": "data/textures/turrets/skins/golden/beam_laser1.png",
+        "haunted": "data/textures/turrets/skins/haunted/beam_laser1.png"
+      }
+    },
+    {
+      "id": "charge_laser1",
+      "default": "data/textures/turrets/charge_laser1.png",
+      "sourcePath": "assets/turrets/charge_laser1.png",
+      "skins": {
+        "blue": "data/textures/turrets/skins/blue/charge_laser1.png",
+        "green": "data/textures/turrets/skins/green/charge_laser1.png",
+        "steampunk": "data/textures/turrets/skins/steampunk/charge_laser1.png",
+        "retrofuture": "data/textures/turrets/skins/retrofuture/charge_laser1.png",
+        "spaceversary": "data/textures/turrets/skins/anniversary/charge_laser1.png",
+        "spacezard": "data/textures/turrets/skins/archon/charge_laser1.png",
+        "advanced": "data/textures/turrets/skins/advanced/charge_laser1.png",
+        "golden": "data/textures/turrets/skins/golden/charge_laser1.png",
+        "haunted": "data/textures/turrets/skins/haunted/charge_laser1.png"
+      }
+    },
+    {
+      "id": "kinetic_cannon1",
+      "default": "data/textures/turrets/kinetic_cannon1.png",
+      "sourcePath": "assets/turrets/kinetic_cannon1.png",
+      "skins": {
+        "blue": "data/textures/turrets/skins/blue/kinetic_cannon1.png",
+        "green": "data/textures/turrets/skins/green/kinetic_cannon1.png",
+        "steampunk": "data/textures/turrets/skins/steampunk/kinetic_cannon1.png",
+        "retrofuture": "data/textures/turrets/skins/retrofuture/kinetic_cannon1.png",
+        "spaceversary": "data/textures/turrets/skins/anniversary/kinetic_cannon1.png",
+        "spacezard": "data/textures/turrets/skins/archon/kinetic_cannon1.png",
+        "advanced": "data/textures/turrets/skins/advanced/kinetic_cannon1.png",
+        "golden": "data/textures/turrets/skins/golden/kinetic_cannon1.png",
+        "haunted": "data/textures/turrets/skins/haunted/kinetic_cannon1.png"
+      }
+    },
+    {
+      "id": "laser_cannon1",
+      "default": "data/textures/turrets/laser_cannon1.png",
+      "sourcePath": "assets/turrets/laser_cannon1.png",
+      "skins": {
+        "blue": "data/textures/turrets/skins/blue/laser_cannon1.png",
+        "green": "data/textures/turrets/skins/green/laser_cannon1.png",
+        "steampunk": "data/textures/turrets/skins/steampunk/laser_cannon1.png",
+        "retrofuture": "data/textures/turrets/skins/retrofuture/laser_cannon1.png",
+        "spaceversary": "data/textures/turrets/skins/anniversary/laser_cannon1.png",
+        "spacezard": "data/textures/turrets/skins/archon/laser_cannon1.png",
+        "advanced": "data/textures/turrets/skins/advanced/laser_cannon1.png",
+        "golden": "data/textures/turrets/skins/golden/laser_cannon1.png",
+        "haunted": "data/textures/turrets/skins/haunted/laser_cannon1.png"
+      }
+    },
+    {
+      "id": "missile_launcher1",
+      "default": "data/textures/turrets/missile_launcher1.png",
+      "sourcePath": "assets/turrets/missile_launcher1.png",
+      "skins": {
+        "blue": "data/textures/turrets/skins/blue/missile_launcher1.png",
+        "green": "data/textures/turrets/skins/green/missile_launcher1.png",
+        "steampunk": "data/textures/turrets/skins/steampunk/missile_launcher1.png",
+        "retrofuture": "data/textures/turrets/skins/retrofuture/missile_launcher1.png",
+        "spaceversary": "data/textures/turrets/skins/anniversary/missile_launcher1.png",
+        "spacezard": "data/textures/turrets/skins/archon/missile_launcher1.png",
+        "advanced": "data/textures/turrets/skins/advanced/missile_launcher1.png",
+        "golden": "data/textures/turrets/skins/golden/missile_launcher1.png",
+        "haunted": "data/textures/turrets/skins/haunted/missile_launcher1.png"
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "id": "G11RapidFire",
+      "name": "Rapid Fire",
+      "description": "2x Fire Rate",
+      "chargeTime": 3,
+      "oneShot": true,
+      "texture": "data/textures/abilities/laser-sparks.png",
+      "sourcePath": "assets/interface/warp/laser-sparks.png"
+    },
+    {
+      "id": "G12DampeningField",
+      "name": "Dampening Field",
+      "description": "Reduces enemy damage in a 500 distance radius by 25%",
+      "chargeTime": 2,
+      "oneShot": false,
+      "texture": "data/textures/abilities/save-arrow.png",
+      "sourcePath": "assets/interface/warp/save-arrow.png"
+    },
+    {
+      "id": "GridBarrier",
+      "name": "Barrier",
+      "description": "Grants Barrier that absorbs damage",
+      "chargeTime": 0,
+      "oneShot": true,
+      "texture": "data/textures/abilities/bolt-shield.png",
+      "sourcePath": "assets/interface/warp/bolt-shield.png"
+    },
+    {
+      "id": "GridDamage",
+      "name": "Damage",
+      "description": "2x Damage",
+      "chargeTime": 0,
+      "oneShot": true,
+      "texture": "data/textures/abilities/riposte.png",
+      "sourcePath": "assets/interface/warp/riposte.png"
+    },
+    {
+      "id": "GridDoubleBarrier",
+      "name": "Double Barrier",
+      "description": "Grants 2 Barriers that absorbs damage",
+      "chargeTime": 0,
+      "oneShot": true,
+      "texture": "data/textures/abilities/bolt-shield.png",
+      "sourcePath": "assets/interface/warp/bolt-shield.png"
+    },
+    {
+      "id": "GridDoubleTap",
+      "name": "Double Tap",
+      "description": "2x Burst Fire",
+      "chargeTime": 0,
+      "oneShot": true,
+      "texture": "data/textures/abilities/flake.png",
+      "sourcePath": "assets/cores/milestones/flake.png"
+    },
+    {
+      "id": "GridDoubler",
+      "name": "Doubler",
+      "description": "2x Damage and Health",
+      "chargeTime": 0,
+      "oneShot": true,
+      "texture": "data/textures/abilities/up-card.png",
+      "sourcePath": "assets/interface/warp/up-card.png"
+    },
+    {
+      "id": "GridFireRate",
+      "name": "Fire Rate",
+      "description": "2x Fire Rate",
+      "chargeTime": 0,
+      "oneShot": true,
+      "texture": "data/textures/abilities/fire_rate_increase.png",
+      "sourcePath": "assets/cores/milestones/fire_rate_increase.png"
+    },
+    {
+      "id": "GridHP",
+      "name": "Durability",
+      "description": "2x Health",
+      "chargeTime": 0,
+      "oneShot": false,
+      "texture": "data/textures/abilities/bolt-shield.png",
+      "sourcePath": "assets/interface/warp/bolt-shield.png"
+    },
+    {
+      "id": "GridRange",
+      "name": "Range Up",
+      "description": "1.5x Range, 0.75x Speed",
+      "chargeTime": 0,
+      "oneShot": true,
+      "texture": "data/textures/abilities/skid-mark.png",
+      "sourcePath": "assets/interface/warp/skid-mark.png"
+    },
+    {
+      "id": "GridSniper",
+      "name": "Sniper",
+      "description": "5x Damage, 2x Range, 0.25x Fire Rate and Speed",
+      "chargeTime": 0,
+      "oneShot": true,
+      "texture": "data/textures/abilities/targeting.png",
+      "sourcePath": "assets/interface/warp/targeting.png"
+    },
+    {
+      "id": "GridSuperCharge",
+      "name": "Super Charge",
+      "description": "2x Damage and Fire Rate",
+      "chargeTime": 0,
+      "oneShot": true,
+      "texture": "data/textures/abilities/laser-sparks.png",
+      "sourcePath": "assets/interface/warp/laser-sparks.png"
+    },
+    {
+      "id": "GridTeleport",
+      "name": "Teleport Drive",
+      "description": "Jump to furthest enemy after 2 seconds, brief 2x damage",
+      "chargeTime": 2,
+      "oneShot": true,
+      "texture": "data/textures/abilities/star-gate.png",
+      "sourcePath": "assets/interface/warp/star-gate.png"
+    }
+  ],
+  "ui": [
+    {
+      "id": "galaxybackground",
+      "texture": "data/textures/ui/galaxybackground.png",
+      "sourcePath": "assets/fleet/galaxybackground.png"
+    },
+    {
+      "id": "health-normal",
+      "texture": "data/textures/ui/health-normal.png",
+      "sourcePath": "assets/fleet/health-normal.png"
+    },
+    {
+      "id": "pause-button",
+      "texture": "data/textures/ui/pause-button.png",
+      "sourcePath": "assets/fleet/pause-button.png"
+    },
+    {
+      "id": "plain-circle",
+      "texture": "data/textures/ui/plain-circle.png",
+      "sourcePath": "assets/fleet/plain-circle.png"
+    },
+    {
+      "id": "plain-square",
+      "texture": "data/textures/ui/plain-square.png",
+      "sourcePath": "assets/fleet/plain-square.png"
+    },
+    {
+      "id": "shield",
+      "texture": "data/textures/ui/shield.png",
+      "sourcePath": "assets/fleet/shield.png"
+    },
+    {
+      "id": "cancel",
+      "texture": "data/textures/ui/cancel.png",
+      "sourcePath": "assets/interface/warp/cancel.png"
+    },
+    {
+      "id": "padlock-open",
+      "texture": "data/textures/ui/padlock-open.png",
+      "sourcePath": "assets/mobile/padlock-open.png"
+    },
+    {
+      "id": "i-beam-nobg",
+      "texture": "data/textures/ui/i-beam-nobg.png",
+      "sourcePath": "assets/resources/i-beam-nobg.png"
+    },
+    {
+      "id": "polar-star-nobg",
+      "texture": "data/textures/ui/polar-star-nobg.png",
+      "sourcePath": "assets/resources/polar-star-nobg.png"
+    }
+  ],
+  "galaxiesIndex": "data/galaxies/index.json"
+}

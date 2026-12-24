@@ -1,0 +1,98 @@
+[
+  {
+    "id": "galaxy1",
+    "galaxyNumber": 1,
+    "name": "UNND-GLX-z121-1",
+    "battleCount": 6,
+    "supportNodeCount": 0,
+    "file": "data/galaxies/galaxy1.json"
+  },
+  {
+    "id": "galaxy2",
+    "galaxyNumber": 2,
+    "name": "UNND-GLX-z113-2",
+    "battleCount": 13,
+    "supportNodeCount": 0,
+    "file": "data/galaxies/galaxy2.json"
+  },
+  {
+    "id": "galaxy3",
+    "galaxyNumber": 3,
+    "name": "UNND-GLX-z107-3",
+    "battleCount": 17,
+    "supportNodeCount": 0,
+    "file": "data/galaxies/galaxy3.json"
+  },
+  {
+    "id": "galaxy4",
+    "galaxyNumber": 4,
+    "name": "UNND-GLX-z95-4",
+    "battleCount": 25,
+    "supportNodeCount": 0,
+    "file": "data/galaxies/galaxy4.json"
+  },
+  {
+    "id": "galaxy5",
+    "galaxyNumber": 5,
+    "name": "UNND-GLX-z89-5",
+    "battleCount": 48,
+    "supportNodeCount": 0,
+    "file": "data/galaxies/galaxy5.json"
+  },
+  {
+    "id": "galaxy6",
+    "galaxyNumber": 6,
+    "name": "UNND-GLX-z69-6",
+    "battleCount": 49,
+    "supportNodeCount": 8,
+    "file": "data/galaxies/galaxy6.json"
+  },
+  {
+    "id": "galaxy7",
+    "galaxyNumber": 7,
+    "name": "UNND-GLX-z60-7",
+    "battleCount": 15,
+    "supportNodeCount": 1,
+    "file": "data/galaxies/galaxy7.json"
+  },
+  {
+    "id": "galaxy8",
+    "galaxyNumber": 8,
+    "name": "UNND-GLX-z52-8",
+    "battleCount": 18,
+    "supportNodeCount": 1,
+    "file": "data/galaxies/galaxy8.json"
+  },
+  {
+    "id": "galaxy9",
+    "galaxyNumber": 9,
+    "name": "UNND-GLX-z46-9",
+    "battleCount": 20,
+    "supportNodeCount": 2,
+    "file": "data/galaxies/galaxy9.json"
+  },
+  {
+    "id": "galaxy10",
+    "galaxyNumber": 10,
+    "name": "UNND-GLX-z40-0",
+    "battleCount": 23,
+    "supportNodeCount": 2,
+    "file": "data/galaxies/galaxy10.json"
+  },
+  {
+    "id": "galaxy11",
+    "galaxyNumber": 11,
+    "name": "UNND-GLX-z32-11",
+    "battleCount": 23,
+    "supportNodeCount": 2,
+    "file": "data/galaxies/galaxy11.json"
+  },
+  {
+    "id": "galaxy12",
+    "galaxyNumber": 12,
+    "name": "UNND-GLX-z28-12",
+    "battleCount": 22,
+    "supportNodeCount": 2,
+    "file": "data/galaxies/galaxy12.json"
+  }
+]

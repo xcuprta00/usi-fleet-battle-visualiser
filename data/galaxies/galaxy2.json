@@ -1,0 +1,1045 @@
+{
+  "id": "galaxy2",
+  "galaxyNumber": 2,
+  "name": "UNND-GLX-z113-2",
+  "overDeploy": true,
+  "recommendedSectorFr": 100,
+  "maxSectorFr": 103,
+  "fixedStartingFr": null,
+  "frTax": 0,
+  "unlockText": "",
+  "completionUpgrade": "G2CompletionBonus",
+  "battles": [
+    {
+      "eventId": "g2_1_b1",
+      "name": "B1",
+      "longName": "",
+      "battleId": "galaxy2_battle1",
+      "difficulty": 1,
+      "gridSize": {
+        "cols": 2,
+        "rows": 5
+      },
+      "hasEnemyBase": false,
+      "fleetSetup": [
+        {
+          "ship": "EnemyArmor",
+          "shipName": "Armored",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyRed1.png",
+          "x": 0,
+          "y": 1,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyShield",
+          "shipName": "Shield",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlue1.png",
+          "x": 0,
+          "y": 3,
+          "mods": [],
+          "difficultyOverride": null
+        }
+      ],
+      "hazards": [],
+      "emittedHazards": [],
+      "resourceReward": [
+        {
+          "resource": "galaxy2FleetScrap",
+          "amount": 10
+        }
+      ],
+      "firstClearReward": [
+        {
+          "upgrade": "G2TransitSpeed"
+        }
+      ],
+      "resourceRequirement": [],
+      "acquireCost": [],
+      "shipCostRequirement": null
+    },
+    {
+      "eventId": "g2_2_b2",
+      "name": "B2",
+      "longName": "",
+      "battleId": "galaxy2_battle2",
+      "difficulty": 1,
+      "gridSize": {
+        "cols": 2,
+        "rows": 5
+      },
+      "hasEnemyBase": false,
+      "fleetSetup": [
+        {
+          "ship": "EnemyShield",
+          "shipName": "Shield",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlue1.png",
+          "x": 0,
+          "y": 0,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyBasic",
+          "shipName": "Enemy",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlack1.png",
+          "x": 0,
+          "y": 2,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyArmor",
+          "shipName": "Armored",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyRed1.png",
+          "x": 0,
+          "y": 4,
+          "mods": [],
+          "difficultyOverride": null
+        }
+      ],
+      "hazards": [],
+      "emittedHazards": [],
+      "resourceReward": [
+        {
+          "resource": "galaxy2FleetScrap",
+          "amount": 15
+        }
+      ],
+      "firstClearReward": [
+        {
+          "upgrade": "G2TransitSpeed"
+        }
+      ],
+      "resourceRequirement": [],
+      "acquireCost": [],
+      "shipCostRequirement": null
+    },
+    {
+      "eventId": "g2_3_b3a",
+      "name": "B3A",
+      "longName": "",
+      "battleId": "galaxy2_battle3a",
+      "difficulty": 1,
+      "gridSize": {
+        "cols": 2,
+        "rows": 5
+      },
+      "hasEnemyBase": false,
+      "fleetSetup": [
+        {
+          "ship": "EnemyArmor",
+          "shipName": "Armored",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyRed1.png",
+          "x": 0,
+          "y": 0,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyArmor",
+          "shipName": "Armored",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyRed1.png",
+          "x": 0,
+          "y": 2,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyShield",
+          "shipName": "Shield",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlue1.png",
+          "x": 0,
+          "y": 4,
+          "mods": [],
+          "difficultyOverride": null
+        }
+      ],
+      "hazards": [],
+      "emittedHazards": [],
+      "resourceReward": [
+        {
+          "resource": "galaxy2FleetScrap",
+          "amount": 20
+        }
+      ],
+      "firstClearReward": [
+        {
+          "upgrade": "G2TransitSpeed"
+        }
+      ],
+      "resourceRequirement": [],
+      "acquireCost": [],
+      "shipCostRequirement": null
+    },
+    {
+      "eventId": "g2_3_b3b",
+      "name": "B3B",
+      "longName": "",
+      "battleId": "galaxy2_battle3b",
+      "difficulty": 1,
+      "gridSize": {
+        "cols": 2,
+        "rows": 5
+      },
+      "hasEnemyBase": false,
+      "fleetSetup": [
+        {
+          "ship": "EnemyArmor",
+          "shipName": "Armored",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyRed1.png",
+          "x": 0,
+          "y": 0,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyShield",
+          "shipName": "Shield",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlue1.png",
+          "x": 0,
+          "y": 2,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyShield",
+          "shipName": "Shield",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlue1.png",
+          "x": 0,
+          "y": 4,
+          "mods": [],
+          "difficultyOverride": null
+        }
+      ],
+      "hazards": [],
+      "emittedHazards": [],
+      "resourceReward": [
+        {
+          "resource": "galaxy2FleetScrap",
+          "amount": 20
+        }
+      ],
+      "firstClearReward": [
+        {
+          "upgrade": "G2TransitSpeed"
+        }
+      ],
+      "resourceRequirement": [],
+      "acquireCost": [],
+      "shipCostRequirement": null
+    },
+    {
+      "eventId": "g2_4_b4a",
+      "name": "B4A",
+      "longName": "",
+      "battleId": "galaxy2_battle4a",
+      "difficulty": 1.15,
+      "gridSize": {
+        "cols": 2,
+        "rows": 5
+      },
+      "hasEnemyBase": false,
+      "fleetSetup": [
+        {
+          "ship": "EnemySkirmisherArmor",
+          "shipName": "Armored Skirmisher",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 3,
+          "deploymentRows": 4,
+          "texture": "data/textures/enemies/enemyRed2.png",
+          "x": 0,
+          "y": 0,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemySkirmisherArmor",
+          "shipName": "Armored Skirmisher",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 3,
+          "deploymentRows": 4,
+          "texture": "data/textures/enemies/enemyRed2.png",
+          "x": 0,
+          "y": 2,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemySkirmisherArmor",
+          "shipName": "Armored Skirmisher",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 3,
+          "deploymentRows": 4,
+          "texture": "data/textures/enemies/enemyRed2.png",
+          "x": 0,
+          "y": 4,
+          "mods": [],
+          "difficultyOverride": null
+        }
+      ],
+      "hazards": [],
+      "emittedHazards": [],
+      "resourceReward": [
+        {
+          "resource": "galaxy2FleetScrap",
+          "amount": 25
+        }
+      ],
+      "firstClearReward": [
+        {
+          "upgrade": "G2TransitSpeed"
+        }
+      ],
+      "resourceRequirement": [],
+      "acquireCost": [],
+      "shipCostRequirement": null
+    },
+    {
+      "eventId": "g2_4_b4b",
+      "name": "B4B",
+      "longName": "",
+      "battleId": "galaxy2_battle4b",
+      "difficulty": 1.15,
+      "gridSize": {
+        "cols": 2,
+        "rows": 5
+      },
+      "hasEnemyBase": false,
+      "fleetSetup": [
+        {
+          "ship": "EnemyShotgunShield",
+          "shipName": "Shielded Shotgun",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 2,
+          "texture": "data/textures/enemies/enemyBlue5.png",
+          "x": 0,
+          "y": 0,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyShotgunShield",
+          "shipName": "Shielded Shotgun",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 2,
+          "texture": "data/textures/enemies/enemyBlue5.png",
+          "x": 0,
+          "y": 2,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyShotgunShield",
+          "shipName": "Shielded Shotgun",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 2,
+          "texture": "data/textures/enemies/enemyBlue5.png",
+          "x": 0,
+          "y": 4,
+          "mods": [],
+          "difficultyOverride": null
+        }
+      ],
+      "hazards": [],
+      "emittedHazards": [],
+      "resourceReward": [
+        {
+          "resource": "galaxy2FleetScrap",
+          "amount": 25
+        }
+      ],
+      "firstClearReward": [
+        {
+          "upgrade": "G2TransitSpeed"
+        }
+      ],
+      "resourceRequirement": [],
+      "acquireCost": [],
+      "shipCostRequirement": null
+    },
+    {
+      "eventId": "g2_4_b5",
+      "name": "B5",
+      "longName": "",
+      "battleId": "galaxy2_battle5",
+      "difficulty": 1.6,
+      "gridSize": {
+        "cols": 2,
+        "rows": 5
+      },
+      "hasEnemyBase": false,
+      "fleetSetup": [
+        {
+          "ship": "EnemyBasic",
+          "shipName": "Enemy",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlack1.png",
+          "x": 0,
+          "y": 0,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyBasic",
+          "shipName": "Enemy",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlack1.png",
+          "x": 0,
+          "y": 2,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyBasic",
+          "shipName": "Enemy",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlack1.png",
+          "x": 0,
+          "y": 4,
+          "mods": [],
+          "difficultyOverride": null
+        }
+      ],
+      "hazards": [],
+      "emittedHazards": [],
+      "resourceReward": [
+        {
+          "resource": "galaxy2FleetScrap",
+          "amount": 25
+        }
+      ],
+      "firstClearReward": [
+        {
+          "upgrade": "G2TransitSpeed"
+        }
+      ],
+      "resourceRequirement": [],
+      "acquireCost": [],
+      "shipCostRequirement": null
+    },
+    {
+      "eventId": "g2_6_b6a",
+      "name": "B6A",
+      "longName": "",
+      "battleId": "galaxy2_battle6a",
+      "difficulty": 2.0,
+      "gridSize": {
+        "cols": 2,
+        "rows": 5
+      },
+      "hasEnemyBase": false,
+      "fleetSetup": [
+        {
+          "ship": "EnemySkirmisherArmor",
+          "shipName": "Armored Skirmisher",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 3,
+          "deploymentRows": 4,
+          "texture": "data/textures/enemies/enemyRed2.png",
+          "x": 0,
+          "y": 4,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemySkirmisherArmor",
+          "shipName": "Armored Skirmisher",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 3,
+          "deploymentRows": 4,
+          "texture": "data/textures/enemies/enemyRed2.png",
+          "x": 0,
+          "y": 3,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemySkirmisherArmor",
+          "shipName": "Armored Skirmisher",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 3,
+          "deploymentRows": 4,
+          "texture": "data/textures/enemies/enemyRed2.png",
+          "x": 0,
+          "y": 2,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyArmor",
+          "shipName": "Armored",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyRed1.png",
+          "x": 0,
+          "y": 1,
+          "mods": [],
+          "difficultyOverride": null
+        }
+      ],
+      "hazards": [],
+      "emittedHazards": [],
+      "resourceReward": [
+        {
+          "resource": "galaxy2FleetScrap",
+          "amount": 30
+        }
+      ],
+      "firstClearReward": [
+        {
+          "upgrade": "G2TransitSpeed"
+        }
+      ],
+      "resourceRequirement": [],
+      "acquireCost": [],
+      "shipCostRequirement": null
+    },
+    {
+      "eventId": "g2_6_b6b",
+      "name": "B6B",
+      "longName": "",
+      "battleId": "galaxy2_battle6b",
+      "difficulty": 2.0,
+      "gridSize": {
+        "cols": 2,
+        "rows": 5
+      },
+      "hasEnemyBase": false,
+      "fleetSetup": [
+        {
+          "ship": "EnemyShotgunShield",
+          "shipName": "Shielded Shotgun",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 2,
+          "texture": "data/textures/enemies/enemyBlue5.png",
+          "x": 0,
+          "y": 4,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyShotgunShield",
+          "shipName": "Shielded Shotgun",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 2,
+          "texture": "data/textures/enemies/enemyBlue5.png",
+          "x": 0,
+          "y": 3,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyShotgunShield",
+          "shipName": "Shielded Shotgun",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 2,
+          "texture": "data/textures/enemies/enemyBlue5.png",
+          "x": 0,
+          "y": 2,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyShield",
+          "shipName": "Shield",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlue1.png",
+          "x": 0,
+          "y": 1,
+          "mods": [],
+          "difficultyOverride": null
+        }
+      ],
+      "hazards": [],
+      "emittedHazards": [],
+      "resourceReward": [
+        {
+          "resource": "galaxy2FleetScrap",
+          "amount": 30
+        }
+      ],
+      "firstClearReward": [
+        {
+          "upgrade": "G2TransitSpeed"
+        }
+      ],
+      "resourceRequirement": [],
+      "acquireCost": [],
+      "shipCostRequirement": null
+    },
+    {
+      "eventId": "g2_7_b7",
+      "name": "B7",
+      "longName": "",
+      "battleId": "galaxy2_battle7",
+      "difficulty": 2.4,
+      "gridSize": {
+        "cols": 2,
+        "rows": 5
+      },
+      "hasEnemyBase": false,
+      "fleetSetup": [
+        {
+          "ship": "EnemyBasic",
+          "shipName": "Enemy",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlack1.png",
+          "x": 0,
+          "y": 4,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyBasic",
+          "shipName": "Enemy",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlack1.png",
+          "x": 0,
+          "y": 3,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyBasic",
+          "shipName": "Enemy",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlack1.png",
+          "x": 0,
+          "y": 2,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyBasic",
+          "shipName": "Enemy",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlack1.png",
+          "x": 0,
+          "y": 1,
+          "mods": [],
+          "difficultyOverride": null
+        }
+      ],
+      "hazards": [],
+      "emittedHazards": [],
+      "resourceReward": [
+        {
+          "resource": "galaxy2FleetScrap",
+          "amount": 30
+        }
+      ],
+      "firstClearReward": [
+        {
+          "upgrade": "G2TransitSpeed"
+        }
+      ],
+      "resourceRequirement": [],
+      "acquireCost": [],
+      "shipCostRequirement": null
+    },
+    {
+      "eventId": "g2_8_b8",
+      "name": "B8",
+      "longName": "",
+      "battleId": "galaxy2_battle8",
+      "difficulty": 3.5,
+      "gridSize": {
+        "cols": 2,
+        "rows": 5
+      },
+      "hasEnemyBase": false,
+      "fleetSetup": [
+        {
+          "ship": "EnemyShotgunShield",
+          "shipName": "Shielded Shotgun",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 2,
+          "texture": "data/textures/enemies/enemyBlue5.png",
+          "x": 0,
+          "y": 4,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyShotgunShield",
+          "shipName": "Shielded Shotgun",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 2,
+          "texture": "data/textures/enemies/enemyBlue5.png",
+          "x": 0,
+          "y": 3,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemySkirmisherArmor",
+          "shipName": "Armored Skirmisher",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 3,
+          "deploymentRows": 4,
+          "texture": "data/textures/enemies/enemyRed2.png",
+          "x": 0,
+          "y": 1,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemySkirmisherArmor",
+          "shipName": "Armored Skirmisher",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 3,
+          "deploymentRows": 4,
+          "texture": "data/textures/enemies/enemyRed2.png",
+          "x": 0,
+          "y": 0,
+          "mods": [],
+          "difficultyOverride": null
+        }
+      ],
+      "hazards": [],
+      "emittedHazards": [],
+      "resourceReward": [
+        {
+          "resource": "galaxy2FleetScrap",
+          "amount": 45
+        }
+      ],
+      "firstClearReward": [
+        {
+          "upgrade": "G2TransitSpeed"
+        }
+      ],
+      "resourceRequirement": [],
+      "acquireCost": [],
+      "shipCostRequirement": null
+    },
+    {
+      "eventId": "g2_10_b9",
+      "name": "B9",
+      "longName": "",
+      "battleId": "galaxy2_battle9",
+      "difficulty": 2.8,
+      "gridSize": {
+        "cols": 2,
+        "rows": 5
+      },
+      "hasEnemyBase": true,
+      "fleetSetup": [
+        {
+          "ship": "EnemyCommandShip",
+          "shipName": "Enemy Base",
+          "class": "command",
+          "deploymentWeight": 1,
+          "deploymentColumns": 1,
+          "deploymentRows": 1,
+          "texture": "data/textures/enemies/base5.png",
+          "x": 1,
+          "y": 2,
+          "mods": [],
+          "difficultyOverride": 4
+        },
+        {
+          "ship": "EnemyShotgunShield",
+          "shipName": "Shielded Shotgun",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 2,
+          "texture": "data/textures/enemies/enemyBlue5.png",
+          "x": 0,
+          "y": 0,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyShotgunShield",
+          "shipName": "Shielded Shotgun",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 2,
+          "texture": "data/textures/enemies/enemyBlue5.png",
+          "x": 0,
+          "y": 1,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemySkirmisherArmor",
+          "shipName": "Armored Skirmisher",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 3,
+          "deploymentRows": 4,
+          "texture": "data/textures/enemies/enemyRed2.png",
+          "x": 0,
+          "y": 2,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemySkirmisherArmor",
+          "shipName": "Armored Skirmisher",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 3,
+          "deploymentRows": 4,
+          "texture": "data/textures/enemies/enemyRed2.png",
+          "x": 0,
+          "y": 3,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemySkirmisherArmor",
+          "shipName": "Armored Skirmisher",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 3,
+          "deploymentRows": 4,
+          "texture": "data/textures/enemies/enemyRed2.png",
+          "x": 0,
+          "y": 4,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyArmor",
+          "shipName": "Armored",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyRed1.png",
+          "x": 1,
+          "y": 4,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyShield",
+          "shipName": "Shield",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlue1.png",
+          "x": 1,
+          "y": 0,
+          "mods": [],
+          "difficultyOverride": null
+        }
+      ],
+      "hazards": [],
+      "emittedHazards": [],
+      "resourceReward": [
+        {
+          "resource": "galaxy2FleetScrap",
+          "amount": 50
+        }
+      ],
+      "firstClearReward": [
+        {
+          "upgrade": "G2UnlockG3"
+        },
+        {
+          "upgrade": "G2TransitSpeedFinal"
+        }
+      ],
+      "resourceRequirement": [],
+      "acquireCost": [],
+      "shipCostRequirement": null
+    },
+    {
+      "eventId": "g2_3_bb1",
+      "name": "BB1",
+      "longName": "",
+      "battleId": "galaxy2_basebattle1",
+      "difficulty": 1.2,
+      "gridSize": {
+        "cols": 2,
+        "rows": 5
+      },
+      "hasEnemyBase": true,
+      "fleetSetup": [
+        {
+          "ship": "EnemyCommandShip",
+          "shipName": "Enemy Base",
+          "class": "command",
+          "deploymentWeight": 1,
+          "deploymentColumns": 1,
+          "deploymentRows": 1,
+          "texture": "data/textures/enemies/base5.png",
+          "x": 1,
+          "y": 2,
+          "mods": [],
+          "difficultyOverride": 2
+        },
+        {
+          "ship": "EnemyShotgunShield",
+          "shipName": "Shielded Shotgun",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 2,
+          "texture": "data/textures/enemies/enemyBlue5.png",
+          "x": 0,
+          "y": 4,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyBasic",
+          "shipName": "Enemy",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlack1.png",
+          "x": 0,
+          "y": 3,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemyBasic",
+          "shipName": "Enemy",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 2,
+          "deploymentRows": 3,
+          "texture": "data/textures/enemies/enemyBlack1.png",
+          "x": 0,
+          "y": 1,
+          "mods": [],
+          "difficultyOverride": null
+        },
+        {
+          "ship": "EnemySkirmisherArmor",
+          "shipName": "Armored Skirmisher",
+          "class": "light",
+          "deploymentWeight": 1,
+          "deploymentColumns": 3,
+          "deploymentRows": 4,
+          "texture": "data/textures/enemies/enemyRed2.png",
+          "x": 0,
+          "y": 0,
+          "mods": [],
+          "difficultyOverride": null
+        }
+      ],
+      "hazards": [],
+      "emittedHazards": [],
+      "resourceReward": [
+        {
+          "resource": "galaxy2FleetScrap",
+          "amount": 50
+        }
+      ],
+      "firstClearReward": [
+        {
+          "upgrade": "G2VoidEnergyReplacer"
+        }
+      ],
+      "resourceRequirement": [],
+      "acquireCost": [],
+      "shipCostRequirement": null
+    }
+  ],
+  "supportNodes": []
+}
