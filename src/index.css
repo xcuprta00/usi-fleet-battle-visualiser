@@ -1,1 +1,17 @@
 @import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Oxanium', ui-sans-serif, system-ui, sans-serif;
+
+  --color-usi-bg: #000000;
+  --color-usi-panel: #1e293b;
+  --color-usi-popup: #2b2151;
+  --color-usi-card: #4f4977;
+  --color-usi-cyan: #34eff8;
+  --color-usi-yellow: #eefc02;
+  --color-usi-support: #04c007;
+  --color-usi-hazard: #ee1c51;
+  --color-usi-tile-player: rgba(51, 240, 247, 0.25);
+  --color-usi-tile-player-hover: rgba(51, 240, 247, 0.9);
+  --color-usi-tile-enemy: rgba(230, 26, 26, 0.25);
+}
