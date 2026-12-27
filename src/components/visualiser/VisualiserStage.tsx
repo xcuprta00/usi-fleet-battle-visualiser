@@ -1,5 +1,5 @@
 import type { RefObject } from 'react';
-import type { BattleDef, GalaxyData } from '@/types/gameData';
+import type { BattleDef, FleetData, GalaxyData } from '@/types/gameData';
 import { EnemyGrid } from './EnemyGrid';
 import { PlayerGrid } from './PlayerGrid';
 import { PlayerShipsColumn } from './PlayerShipsColumn';
@@ -9,6 +9,7 @@ interface VisualiserStageProps {
   scale: number;
   galaxy: GalaxyData | null;
   battle: BattleDef | null;
+  fleetData: FleetData | null;
 }
 
 /**
@@ -21,6 +22,7 @@ export function VisualiserStage({
   scale,
   galaxy,
   battle,
+  fleetData,
 }: VisualiserStageProps) {
   return (
     <div
@@ -36,7 +38,7 @@ export function VisualiserStage({
     >
       <PlayerGrid />
       <PlayerShipsColumn />
-      <EnemyGrid galaxy={galaxy} battle={battle} />
+      <EnemyGrid galaxy={galaxy} battle={battle} fleetData={fleetData} />
     </div>
   );
 }

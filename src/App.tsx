@@ -25,7 +25,7 @@ export function App() {
 
   const [selectedGalaxyId, setSelectedGalaxyId] = useState('galaxy1');
   const [selectedBattleId, setSelectedBattleId] = useState('');
-  const { galaxyIndex, galaxyData, isLoading, error } =
+  const { fleetData, galaxyIndex, galaxyData, isLoading, error } =
     useFleetData(selectedGalaxyId);
 
   // Derive active battle so switching galaxies automatically falls back to battle 1
@@ -81,6 +81,7 @@ export function App() {
           scale={scale}
           galaxy={galaxyData}
           battle={activeBattle}
+          fleetData={fleetData}
         />
       </div>
 
