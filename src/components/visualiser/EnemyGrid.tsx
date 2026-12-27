@@ -2,7 +2,7 @@
 export function EnemyGrid() {
   return (
     <section className="flex flex-col gap-5">
-      <header className="border-usi-cyan bg-usi-panel flex h-[88px] items-center justify-center border px-4">
+      <header className="border-usi-cyan bg-usi-panel flex h-22 items-center justify-center border px-4">
         <span className="text-usi-cyan text-lg font-semibold">
           Battle Stats
         </span>

@@ -17,9 +17,11 @@ export function VisualiserStage({ stageRef, scale }: VisualiserStageProps) {
   return (
     <div
       ref={stageRef}
-      className="bg-usi-bg grid h-[1080px] w-[1920px] grid-cols-[1fr_320px_1fr] gap-6 p-6"
+      className="bg-usi-bg grid grid-cols-[1fr_320px_1fr] gap-6 p-6"
       // Scale from top-left so the outer sizing box in App keeps layout bounds and click hitboxes aligned
       style={{
+        width: 1920,
+        height: 1080,
         transform: `scale(${scale})`,
         transformOrigin: 'top left',
       }}
