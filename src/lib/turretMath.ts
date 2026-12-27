@@ -87,7 +87,7 @@ export function resolveTurretScale(
   skin: SkinDef | undefined,
   primaryMod: PlayerModDef | undefined,
 ): number {
-  // is this evil or enlightened?
+  // very evil
   return (
     (primaryMod?.weaponTurretScale ??
       ship.weaponTurretScale ??
