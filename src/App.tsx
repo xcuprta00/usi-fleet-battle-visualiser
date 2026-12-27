@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { EditorSidebar } from '@/components/editor/EditorSidebar';
 import { VisualiserStage } from '@/components/visualiser/VisualiserStage';
+import { useFleetData } from '@/hooks/useFleetData';
 import {
   STAGE_HEIGHT,
   STAGE_WIDTH,
@@ -21,6 +22,22 @@ export function App() {
   const stageRef = useRef<HTMLDivElement | null>(null);
   const scale = useStageScale(viewportRef);
   const [isEditorOpen, setIsEditorOpen] = useState(false);
+
+  const [selectedGalaxyId, setSelectedGalaxyId] = useState('galaxy1');
+  const [selectedBattleId, setSelectedBattleId] = useState('');
+  const { galaxyIndex, galaxyData, isLoading, error } =
+    useFleetData(selectedGalaxyId);
+
+  // Derive active battle so switching galaxies automatically falls back to battle 1
+  const activeBattle =
+    galaxyData?.battles.find((b) => b.battleId === selectedBattleId) ??
+    galaxyData?.battles[0] ??
+    null;
+
+  const handleSelectGalaxy = (galaxyId: string) => {
+    setSelectedGalaxyId(galaxyId);
+    setSelectedBattleId('');
+  };
 
   // Global keyboard shortcuts: Escape closes the drawer; E toggles it outside form fields
   useEffect(() => {
@@ -59,8 +76,25 @@ export function App() {
           height: STAGE_HEIGHT * scale,
         }}
       >
-        <VisualiserStage stageRef={stageRef} scale={scale} />
+        <VisualiserStage
+          stageRef={stageRef}
+          scale={scale}
+          galaxy={galaxyData}
+          battle={activeBattle}
+        />
       </div>
+
+      {/* Status banners outside stageRef so they never appear in PNG exports */}
+      {error && (
+        <div className="border-usi-hazard bg-usi-panel text-usi-hazard fixed top-4 left-4 z-20 border px-3 py-1.5 text-xs">
+          {error}
+        </div>
+      )}
+      {isLoading && !error && (
+        <div className="border-usi-cyan bg-usi-panel text-usi-cyan fixed top-4 left-4 z-20 border px-3 py-1.5 text-xs">
+          Loading battle data...
+        </div>
+      )}
 
       {/* Outside stageRef so neither the button nor the drawer can appear in PNG exports */}
       {!isEditorOpen && (
@@ -73,7 +107,17 @@ export function App() {
         </button>
       )}
 
-      {isEditorOpen && <EditorSidebar onClose={() => setIsEditorOpen(false)} />}
+      {isEditorOpen && (
+        <EditorSidebar
+          galaxyIndex={galaxyIndex}
+          selectedGalaxyId={selectedGalaxyId}
+          battles={galaxyData?.battles ?? []}
+          selectedBattleId={activeBattle?.battleId ?? ''}
+          onSelectGalaxy={handleSelectGalaxy}
+          onSelectBattle={setSelectedBattleId}
+          onClose={() => setIsEditorOpen(false)}
+        />
+      )}
     </div>
   );
 }
